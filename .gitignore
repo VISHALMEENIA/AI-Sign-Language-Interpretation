@@ -1,0 +1,32 @@
+﻿# Virtual environment
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Environment
+.env
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated folders
+uploads/
+runs/
+results/
+
+# Large videos
+*.mov
+*.mp4
+
+# Dataset archives
+*.zip
+*.rar
+
+# Model files
+*.pt
+*.pth
